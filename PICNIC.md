@@ -27,5 +27,6 @@
 |4|kedarnath|18\01\21|
 |5|ladahk|19\01\21|
 
+![picnic spot](https://image.shutterstock.com/image-photo/bright-spring-view-cameo-island-260nw-1048185397.jpg)
 
 
